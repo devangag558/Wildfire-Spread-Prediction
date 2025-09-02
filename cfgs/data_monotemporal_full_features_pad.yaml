@@ -1,0 +1,13 @@
+data_dir: /data/WildfireSpreadTS_HDF5
+batch_size: 16
+n_leading_observations: 5
+crop_side_length: 128
+load_from_hdf5: true
+num_workers: 8
+remove_duplicate_features: False
+features_to_keep: [0, 1, 2, 3, 4, 38, 39]
+n_leading_observations_test_adjustment: 5
+is_pad: true
+return_doy: True
+days_forecast: 5
+data_fold_id: 2
